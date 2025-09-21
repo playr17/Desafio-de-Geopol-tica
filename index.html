@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Desafio Geopolítico - Projeto de Geopolítica</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="game-container">
+    <!-- Título do Jogo e Informações do Projeto -->
+    <h1>Desafio Geopolítico</h1>
+    <p id="project-title">Projeto de Geopolítica</p>
+    <p id="authors">Criado por: Igor Vicentin & Diego Henrique 3°</p>
+
+    <!-- Pontuação -->
+    <p id="score">Pontuação: 0</p>
+
+    <!-- Container para as bandeiras -->
+    <div id="flag-container"></div>
+
+    <!-- Container da Pergunta -->
+    <div id="question-container">
+      <p id="question">Carregando pergunta...</p>
+    </div>
+
+    <!-- Opções de Resposta -->
+    <div id="answers">
+      <button class="answer-btn" onclick="checkAnswer('A')">Resposta A</button>
+      <button class="answer-btn" onclick="checkAnswer('B')">Resposta B</button>
+      <button class="answer-btn" onclick="checkAnswer('C')">Resposta C</button>
+      <button class="answer-btn" onclick="checkAnswer('D')">Resposta D</button>
+    </div>
+
+    <!-- Feedback e Botão para Próxima Pergunta -->
+    <p id="feedback"></p>
+    <button id="next-btn" onclick="nextQuestion()">Próxima Pergunta</button>
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
